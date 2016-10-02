@@ -20,7 +20,7 @@
 * 회원가입 정상적으로 성공 : registersuccess.jsp
 * 로그인 페이지 : loginform.jsp
 * 로그인 정보 불일치 : loginerror.jsp
-* 로그인 성공 : loginsuccess.jsp
+* 로그인 성공 : success.jsp
 
 ***
 
