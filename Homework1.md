@@ -10,7 +10,9 @@
 * 로그인 페이지로 이동한다.(go to login page 클릭)
 * 가입한 아이디와 비밀먼호를 입력하면 그 회원의 정보가 출력된다.
 * 아이디와 비밀번호가 일치해야만 로그인되며, 불일치 시 error페이지로 이동한다.
+
 ***
+
 * 메인 페이지 : index.jsp 
 * 회원가입 페이지 : register.jsp
 * 회원가입 할 때 동일한 아이디 존재하는 경우 : sameId.jsp
@@ -19,7 +21,9 @@
 * 로그인 페이지 : loginform.jsp
 * 로그인 정보 불일치 : loginerror.jsp
 * 로그인 성공 : loginsuccess.jsp
+
 ***
+
 * Doregister클래스에서 이미 존재하는 아이디가 아니며, 누락된 정보가 없는 경우 회원가입에 성공하고, 이를 service객체에 추가시키고,
 registersuccess.jsp에 전달하기위해 request.setAttribute("customer",customer)를 사용하여 key값 customer에 customer값을 저장하여 전달한다.
 
