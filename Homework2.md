@@ -20,11 +20,11 @@
 
 * View의 구성
 
-메인페이지(home.jsp)
-학기별 이수 조회 페이지(list.jsp)
-학기별 이수 과목 조회(viewlist.jsp)
-이수 구분별 조회 페이지(list2.jsp)
-수강신청 페이지(listin.jsp)
-수강신청 완료 페이지(addok.jsp)
-수강신청 현황 조회 페이지(listcheck.jsp)
+* 메인페이지(home.jsp)
+* 학기별 이수 조회 페이지(list.jsp)
+* 학기별 이수 과목 조회(viewlist.jsp)
+* 이수 구분별 조회 페이지(list2.jsp)
+* 수강신청 페이지(listin.jsp)
+* 수강신청 완료 페이지(addok.jsp)
+* 수강신청 현황 조회 페이지(listcheck.jsp)
 
